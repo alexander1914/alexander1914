@@ -27,6 +27,6 @@
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,kafka,angular,ts,js,html,css,sass,bootstrap,nodejs,express,npm,cs,dotnet,git,github,githubactions,gitlab,bitbucket,jenkins,docker,kubernetes,openshift,aws,azure,gcp,heroku,firebase,netlify,postgres,mysql,mongodb,elasticsearch,grafana,idea,vscode,visualstudio,linux,windows&perline=14" /></a></p>
 
-
+[![@alexander1914's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=alexander1914&theme=0)](https://git-wrapped.com/2026/alexander1914)
 
 
